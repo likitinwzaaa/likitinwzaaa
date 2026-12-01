@@ -30,7 +30,7 @@
 
 ### 🛠️ Stuff I use
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,tailwind,go,aws,netlify,git,windows" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,go,git" />
 </p>
 
 ### 🚀 Projects
